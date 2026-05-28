@@ -3,7 +3,7 @@
 **Senior / Lead Frontend Engineer. Web3 and AI.**
 Madrid, Spain (CET) · Fully remote
 
-8+ years in frontend, nearly 6 building production Web3 across EVM and Solana. I led frontend at GAME7, took a platform from PaaS to SaaS, and shipped AI features into production dapps. I build across the stack when the work needs it: onchain frontends, Node services, LLM agents, and MCP tooling.
+8+ years as a software engineer with a frontend focus, nearly 6 building production Web3 across EVM and Solana. I led frontend at GAME7, took a platform from PaaS to SaaS, and shipped AI features into production dapps. I build across the stack when the work needs it: onchain frontends, Node services, LLM agents, and MCP tooling.
 
 **Recent highlights**
 
