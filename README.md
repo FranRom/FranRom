@@ -1,14 +1,16 @@
 ## Hi, I'm Fran
 
-**Senior / Lead Frontend Engineer. Web3 and AI.**
+**Senior / Lead Frontend Engineer | Full-Stack | Product | AI | Web3.**
 Madrid, Spain (CET) · Fully remote
 
-8+ years as a software engineer with a frontend focus, nearly 6 building production Web3 across EVM and Solana. I led frontend at GAME7, took a platform from PaaS to SaaS, and shipped AI features into production dapps. I build across the stack when the work needs it: onchain frontends, Node services, LLM agents, and MCP tooling.
+Senior Frontend Engineer with 8+ years building production software, leading engineering teams, and owning features end-to-end. 
+I work across the full stack in TypeScript: React and Next.js on the frontend, Node.js and GraphQL services on the backend. I led the frontend team at GAME7, shipped a multi-tenant SaaS platform, and integrated LLM-powered features into live products. 
+My goal is to solve product problems
 
 **Recent highlights**
 
-- Migrated GAME7 from single-tenant PaaS to multi-tenant SaaS (auth, billing, tenant isolation), leading a team of 3.
-- Took two yield DeFi platforms from zero to mainnet, ~$1M TVL at peak.
+- Migrated Summon platform (Game7) from single-tenant PaaS to multi-tenant SaaS (auth, billing, tenant isolation), leading a team of 3.
+- Created a yield DeFi platform from zero to mainnet, ~$1M TVL at peak.
 - Built real-time trading games on high-frequency WebSocket price feeds with low-latency frontend state.
 
 ---
@@ -53,6 +55,6 @@ Instead of reading a PDF, recruiters can ask the bot about my stack, projects, o
 
 ## Open to work
 
-Senior / Lead Frontend or Full Stack roles. Web3 or AI. Fully remote, CET.
+Senior / Lead Frontend or Full Stack roles. Product-oriented, Web3 or AI. Fully remote, CET.
 
 [LinkedIn](https://linkedin.com/in/franrom) · [Ask my CV bot](https://cv-bot-five.vercel.app)
